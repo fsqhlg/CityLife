@@ -224,6 +224,8 @@ java -Dfile.encoding=UTF-8 -jar target/hm-dianping-0.0.1-SNAPSHOT.jar
 
 ## 7. 压测结果（本地单机）
 
+可以用 [秒杀链路验证](docs/seckill-verification.md) 中的脚本复跑并发建单，也可以按其中的步骤验证 RocketMQ Broker 短暂中断后的 outbox 重投。
+
 测试条件：Windows 本机、MySQL/Redis/RocketMQ/应用同机、Redis 5.0.14.1、RocketMQ 4.9.8、库存 100、200 个不同登录用户、线程栅栏同时发起请求。
 
 | 指标 | 结果 |
